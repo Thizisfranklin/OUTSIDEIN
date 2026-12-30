@@ -9,4 +9,5 @@ for folder,pattern in [('figures','*.png'),('reports','*.pdf'),('presentations',
     (D/folder).mkdir(exist_ok=True)
     for f in (R/folder).glob(pattern):
         if f.is_file():shutil.copy2(f,D/folder/f.name)
+shutil.copy2(R/'experiments'/'comparative_results.json', D/'comparative_results.json')
 (D/'.nojekyll').touch()
