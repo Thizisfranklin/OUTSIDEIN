@@ -8,7 +8,7 @@ I started OutsideIn to investigate whether an analyst can recover some of that l
 
 Netflix provides a natural starting point. It announced in April 2024 that it would stop regularly publishing quarterly membership and average revenue per membership figures beginning with Q1 2025. Its past disclosures provide ground truth for an experiment: **what would I have estimated if those historical figures had already been unavailable?** The actual post-discontinuation KPI cannot be scored against an undisclosed result.
 
-**Research publications:** [Working paper](reports/OutsideIn_Technical_Paper.pdf) · [Research memo](reports/OutsideIn_Investment_Memo.pdf) · [Presentation (.pptx)](presentations/OutsideIn_Executive.pptx)
+**[Explore the live research dashboard](https://outsidein-research-franklin.munachisoosualaaham.chatgpt.site)** · [Working paper (PDF)](reports/OutsideIn_Technical_Paper.pdf) · [Research memo (PDF)](reports/OutsideIn_Investment_Memo.pdf) · [View the research talk (PDF)](presentations/OutsideIn_Executive.pdf) · [Download PowerPoint](https://outsidein-research-franklin.munachisoosualaaham.chatgpt.site/presentations/OutsideIn_Executive.pptx)
 
 ## The five research layers
 
@@ -92,11 +92,14 @@ pip install -r requirements.txt
 python -m src.model
 python -m src.store
 python -m src.figures
+python -m src.publish
 python -m unittest discover -s tests -v
 python -m uvicorn api.main:app --reload
 ```
 
 The frozen data is sufficient for the experiments. Open `http://127.0.0.1:8000` for the local research replay or open `frontend/replay.html` directly in a browser. API documentation is available at `/docs`. The standalone app stores actuals in client-side data; its reveal is a research interface, not an enforced holdout boundary.
+
+For the public-facing static dashboard, run `python -m src.site` followed by `python -m http.server 8080 --directory dist` and visit `http://localhost:8080`. The hosted version is a static snapshot; the FastAPI service can be run locally.
 
 For independent data acquisition, set `SEC_USER_AGENT` to an actual contact name and email, then execute `python -m src.acquire`, `python -m src.prepare`, and `python -m src.forensics` in a fresh checkout. Source hashes and filing links are retained; full issuer HTML is not redistributed. Acquisition at a later date may return revised source bytes.
 

@@ -6,3 +6,5 @@ data/raw/*_8k.htm
 data/raw/*_index.json
 data/raw/*submissions*.json
 data/processed/disclosure_candidates_local.csv
+
+dist/
