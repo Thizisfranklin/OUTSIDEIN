@@ -20,3 +20,14 @@ Netflix: verified contiguous paid KPI, dated SEC exhibits, compatible attention 
 
 ## Other data choices
 Google Trends normalized indices can depend on queried interval and sampling; vintage risk. Store rankings and reviews have incomplete historic coverage and platform biases. Credit/debit panels are commercially promising and often paid; not accessed. Macroeconomic series require original-vintage ALFRED alignment, not latest revised observations. Nielsen methodology change creates a specifically testable break but data sample would be smaller; reserve for a follow-up. Wikipedia data is reproducible, publicly licensed, and modestly sized; do not equate attention with engagement or paying users.
+
+### Primary-disclosure cross-check
+
+The following issuer sources confirm why the screened business models cannot be interpreted interchangeably. I use these documents to assess candidate metrics, not as additional observations in the Netflix forecast exercise.
+
+| Issuer | Evidence reviewed | Economic distinction |
+|---|---|---|
+| Spotify | [Q4 2024 results](https://newsroom.spotify.com/2025-02-04/spotify-reports-fourth-quarter-2024-earnings/) | Monthly active users and subscribers are distinct populations; subscription conversion matters. |
+| Roblox | [Q4 2024 results](https://ir.roblox.com/news/news-details/2025/Roblox-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results/) | Active users, engagement, payers and bookings capture different mechanisms. |
+| DoorDash | [Q4 2024 results](https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx) | Orders, marketplace value and revenue depend on order size and monetization. |
+| Netflix | [Q4 2024 shareholder letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528025000033/ex991_q424.htm) and [Q1 2025 filing](https://www.sec.gov/Archives/edgar/data/1065280/000106528025000176/nflx-20250331.htm) | A reporting discontinuation allows historical validation before actuals disappear. |
