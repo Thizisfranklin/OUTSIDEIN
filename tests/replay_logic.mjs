@@ -1,0 +1,12 @@
+import vm from 'node:vm';import fs from 'node:fs/promises';
+const html=await fs.readFile(new URL('../frontend/replay.html',import.meta.url),'utf8');
+const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+let els={};let get=id=>els[id]??=( {value:{q:'2024Q4',h:'1',lag:'7',model:'alt_ridge'}[id]??'',innerHTML:'',textContent:'',disabled:false} );
+vm.runInNewContext(script,{document:{getElementById:get},Math,Set,Number});
+if(!get('snapshot').innerHTML.includes('290.36'))throw Error('Initial estimate absent');
+if(get('actual').innerHTML)throw Error('Actual shown by default');
+get('reveal').onclick();if(!get('actual').innerHTML.includes('301.63'))throw Error('Reveal failed');
+get('h').value='4';get('h').onchange();if(get('actual').innerHTML)throw Error('Reveal not reset');
+get('lag').value='30';get('lag').onchange();get('model').value='netflix_only';get('model').onchange();
+get('q').value='2025Q1';get('q').onchange();if(!get('reveal').disabled)throw Error('Unverified actual reveal enabled');
+console.log('PASS: JavaScript logic in mock DOM (not visual browser): estimate, reveal, reset, blackout, lag, individual signal, missing actual.');

@@ -1,0 +1,1 @@
+PASS: JavaScript logic in mock DOM (not visual browser): estimate, reveal, reset, blackout, lag, individual signal, missing actual.

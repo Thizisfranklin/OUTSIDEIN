@@ -1,0 +1,1 @@
+BLOCKED: chromium browser executable was unavailable. No real-browser rendering or interaction was verified. The mock-DOM logic test passed separately.
