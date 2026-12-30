@@ -1,0 +1,661 @@
+{
+  "meta": {
+    "data": [
+      {
+        "quarter": "2021Q4",
+        "facebook_dau_m": 1930.0,
+        "family_dap_m": 2820,
+        "facebook_mau_m": 2910.0,
+        "family_map_m": 3590.0,
+        "release_date": "2022-02-02",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Fourth-Quarter-and-Full-Year-2021-Results/default.aspx"
+      },
+      {
+        "quarter": "2022Q1",
+        "facebook_dau_m": 1960.0,
+        "family_dap_m": 2870,
+        "facebook_mau_m": 2940.0,
+        "family_map_m": 3640.0,
+        "release_date": "2022-04-27",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-First-Quarter-2022-Results/default.aspx"
+      },
+      {
+        "quarter": "2022Q2",
+        "facebook_dau_m": 1970.0,
+        "family_dap_m": 2880,
+        "facebook_mau_m": 2930.0,
+        "family_map_m": 3650.0,
+        "release_date": "2022-07-27",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Second-Quarter-2022-Results/default.aspx"
+      },
+      {
+        "quarter": "2022Q3",
+        "facebook_dau_m": 1980.0,
+        "family_dap_m": 2930,
+        "facebook_mau_m": 2960.0,
+        "family_map_m": 3710.0,
+        "release_date": "2022-10-26",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Third-Quarter-2022-Results/default.aspx"
+      },
+      {
+        "quarter": "2022Q4",
+        "facebook_dau_m": 2000.0,
+        "family_dap_m": 2960,
+        "facebook_mau_m": 2960.0,
+        "family_map_m": 3740.0,
+        "release_date": "2023-02-01",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/"
+      },
+      {
+        "quarter": "2023Q1",
+        "facebook_dau_m": 2040.0,
+        "family_dap_m": 3020,
+        "facebook_mau_m": 2990.0,
+        "family_map_m": 3810.0,
+        "release_date": "2023-04-26",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-First-Quarter-2023-Results/default.aspx"
+      },
+      {
+        "quarter": "2023Q2",
+        "facebook_dau_m": 2060.0,
+        "family_dap_m": 3070,
+        "facebook_mau_m": 3030.0,
+        "family_map_m": 3880.0,
+        "release_date": "2023-07-26",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Second-Quarter-2023-Results/default.aspx"
+      },
+      {
+        "quarter": "2023Q3",
+        "facebook_dau_m": 2090.0,
+        "family_dap_m": 3140,
+        "facebook_mau_m": 3050.0,
+        "family_map_m": 3960.0,
+        "release_date": "2023-10-25",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Third-Quarter-2023-Results/default.aspx"
+      },
+      {
+        "quarter": "2023Q4",
+        "facebook_dau_m": 2110.0,
+        "family_dap_m": 3190,
+        "facebook_mau_m": 3070.0,
+        "family_map_m": 3980.0,
+        "release_date": "2024-02-01",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx"
+      },
+      {
+        "quarter": "2024Q1",
+        "facebook_dau_m": null,
+        "family_dap_m": 3240,
+        "facebook_mau_m": null,
+        "family_map_m": null,
+        "release_date": "2024-04-24",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-First-Quarter-2024-Results/default.aspx"
+      }
+    ],
+    "test": [
+      {
+        "quarter": "2023Q1",
+        "facebook_dau_m": 2040.0,
+        "family_dap_m": 3020,
+        "facebook_mau_m": 2990.0,
+        "family_map_m": 3810.0,
+        "release_date": "2023-04-26",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-First-Quarter-2023-Results/default.aspx",
+        "h": 1,
+        "persistence_m": 2000.0,
+        "trend_m": 2017.5,
+        "bridge_m": 2062.4390243902
+      },
+      {
+        "quarter": "2023Q2",
+        "facebook_dau_m": 2060.0,
+        "family_dap_m": 3070,
+        "facebook_mau_m": 3030.0,
+        "family_map_m": 3880.0,
+        "release_date": "2023-07-26",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Second-Quarter-2023-Results/default.aspx",
+        "h": 2,
+        "persistence_m": 2000.0,
+        "trend_m": 2035.0,
+        "bridge_m": 2096.5853658537
+      },
+      {
+        "quarter": "2023Q3",
+        "facebook_dau_m": 2090.0,
+        "family_dap_m": 3140,
+        "facebook_mau_m": 3050.0,
+        "family_map_m": 3960.0,
+        "release_date": "2023-10-25",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Third-Quarter-2023-Results/default.aspx",
+        "h": 3,
+        "persistence_m": 2000.0,
+        "trend_m": 2052.5,
+        "bridge_m": 2144.3902439024
+      },
+      {
+        "quarter": "2023Q4",
+        "facebook_dau_m": 2110.0,
+        "family_dap_m": 3190,
+        "facebook_mau_m": 3070.0,
+        "family_map_m": 3980.0,
+        "release_date": "2024-02-01",
+        "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx",
+        "h": 4,
+        "persistence_m": 2000.0,
+        "trend_m": 2070.0,
+        "bridge_m": 2178.5365853659
+      }
+    ],
+    "metrics": [
+      {
+        "model": "persistence_m",
+        "mae_m": 75.0,
+        "n": 4
+      },
+      {
+        "model": "trend_m",
+        "mae_m": 31.25,
+        "n": 4
+      },
+      {
+        "model": "bridge_m",
+        "mae_m": 45.487804878,
+        "n": 4
+      }
+    ],
+    "post": {
+      "period": "2024Q1",
+      "estimate_m": 2189.189189189189,
+      "actual": null
+    },
+    "ratio": 0.6829268292682927
+  },
+  "roblox": {
+    "monthly": [
+      {
+        "period": "2023-01",
+        "release_date": "2023-02-15",
+        "dau_m": 65.0,
+        "hours_b": 5.0,
+        "bookings_low_usd_m": 267,
+        "bookings_high_usd_m": 271,
+        "source_url": "https://ir.roblox.com/news/news-details/2023/Roblox-Reports-Fourth-Quarter-and-Full-Year-2022-Financial-Results/default.aspx",
+        "midpoint": 269.0,
+        "estimated_quarter": 807.0,
+        "signed_error": 33.2,
+        "lead_days": 84
+      },
+      {
+        "period": "2023-02",
+        "release_date": "2023-03-15",
+        "dau_m": 67.3,
+        "hours_b": 4.6,
+        "bookings_low_usd_m": 243,
+        "bookings_high_usd_m": 247,
+        "source_url": "https://markets.financialcontent.com/stocks/article/bizwire-2023-3-15-roblox-reports-february-2023-key-metrics",
+        "midpoint": 245.0,
+        "estimated_quarter": 771.0,
+        "signed_error": -2.8,
+        "lead_days": 56
+      },
+      {
+        "period": "2023-03",
+        "release_date": "2023-04-17",
+        "dau_m": 66.2,
+        "hours_b": 4.8,
+        "bookings_low_usd_m": 247,
+        "bookings_high_usd_m": 255,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509823000065/rblx-20230417xexhibit991.htm",
+        "midpoint": 251.0,
+        "estimated_quarter": 765.0,
+        "signed_error": -8.8,
+        "lead_days": 23
+      }
+    ],
+    "actual": 773.8,
+    "prior": 899.4,
+    "sum_low": 757.0,
+    "sum_high": 773.0
+  },
+  "growth": {
+    "spotify": [
+      {
+        "quarter": "2022Q4",
+        "mau_m": 489,
+        "paid_subscribers_m": 205,
+        "revenue_eur_m": 3166,
+        "gross_margin_pct": 25.3,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm",
+        "paid_share_pct": 41.9222903885
+      },
+      {
+        "quarter": "2023Q1",
+        "mau_m": 515,
+        "paid_subscribers_m": 210,
+        "revenue_eur_m": 3042,
+        "gross_margin_pct": 25.2,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm",
+        "paid_share_pct": 40.7766990291
+      },
+      {
+        "quarter": "2023Q2",
+        "mau_m": 551,
+        "paid_subscribers_m": 220,
+        "revenue_eur_m": 3177,
+        "gross_margin_pct": 24.1,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm",
+        "paid_share_pct": 39.9274047187
+      },
+      {
+        "quarter": "2023Q3",
+        "mau_m": 574,
+        "paid_subscribers_m": 226,
+        "revenue_eur_m": 3357,
+        "gross_margin_pct": 26.4,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm",
+        "paid_share_pct": 39.3728222997
+      },
+      {
+        "quarter": "2023Q4",
+        "mau_m": 602,
+        "paid_subscribers_m": 236,
+        "revenue_eur_m": 3671,
+        "gross_margin_pct": 26.7,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036124005769/ef20020473_ex99-1.htm",
+        "paid_share_pct": 39.2026578073
+      },
+      {
+        "quarter": "2024Q1",
+        "mau_m": 615,
+        "paid_subscribers_m": 239,
+        "revenue_eur_m": 3636,
+        "gross_margin_pct": 27.6,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm",
+        "paid_share_pct": 38.8617886179
+      },
+      {
+        "quarter": "2024Q2",
+        "mau_m": 626,
+        "paid_subscribers_m": 246,
+        "revenue_eur_m": 3807,
+        "gross_margin_pct": 29.2,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm",
+        "paid_share_pct": 39.2971246006
+      },
+      {
+        "quarter": "2024Q3",
+        "mau_m": 640,
+        "paid_subscribers_m": 252,
+        "revenue_eur_m": 3988,
+        "gross_margin_pct": 31.1,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm",
+        "paid_share_pct": 39.375
+      },
+      {
+        "quarter": "2024Q4",
+        "mau_m": 675,
+        "paid_subscribers_m": 263,
+        "revenue_eur_m": 4242,
+        "gross_margin_pct": 32.2,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125002936/ef20042791_ex99-1.htm",
+        "paid_share_pct": 38.962962963
+      },
+      {
+        "quarter": "2025Q1",
+        "mau_m": 678,
+        "paid_subscribers_m": 268,
+        "revenue_eur_m": 4190,
+        "gross_margin_pct": 31.6,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126017211/ef20071303_ex99-1.htm",
+        "paid_share_pct": 39.5280235988
+      },
+      {
+        "quarter": "2025Q2",
+        "mau_m": 696,
+        "paid_subscribers_m": 276,
+        "revenue_eur_m": 4193,
+        "gross_margin_pct": 31.5,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125040271/ef20057592_ex99-1.htm",
+        "paid_share_pct": 39.6551724138
+      },
+      {
+        "quarter": "2025Q3",
+        "mau_m": 713,
+        "paid_subscribers_m": 281,
+        "revenue_eur_m": 4272,
+        "gross_margin_pct": 31.6,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036125040271/ef20057592_ex99-1.htm",
+        "paid_share_pct": 39.4109396914
+      },
+      {
+        "quarter": "2025Q4",
+        "mau_m": 751,
+        "paid_subscribers_m": 290,
+        "revenue_eur_m": 4531,
+        "gross_margin_pct": 33.1,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1639920/000114036126004482/ef20065075_ex99-1.htm",
+        "paid_share_pct": 38.6151797603
+      }
+    ],
+    "duolingo": [
+      {
+        "quarter": "2022Q4",
+        "mau_m": 60.7,
+        "dau_m": 16.3,
+        "paid_subscribers_m": 4.2,
+        "bookings_usd_m": 126.4,
+        "source_url": "https://investors.duolingo.com/static-files/1f56c283-95c6-46ae-b970-683445c3e23d",
+        "paid_share_pct": 6.9192751236,
+        "dau_share_pct": 26.8533772652
+      },
+      {
+        "quarter": "2023Q4",
+        "mau_m": 88.4,
+        "dau_m": 26.9,
+        "paid_subscribers_m": 6.6,
+        "bookings_usd_m": 191.0,
+        "source_url": "https://investors.duolingo.com/static-files/1f56c283-95c6-46ae-b970-683445c3e23d",
+        "paid_share_pct": 7.4660633484,
+        "dau_share_pct": 30.4298642534
+      },
+      {
+        "quarter": "2024Q1",
+        "mau_m": 97.6,
+        "dau_m": 31.4,
+        "paid_subscribers_m": 7.4,
+        "bookings_usd_m": 197.5,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000098/q1fy25duolingo3-31x25share.htm",
+        "paid_share_pct": 7.5819672131,
+        "dau_share_pct": 32.1721311475
+      },
+      {
+        "quarter": "2024Q2",
+        "mau_m": 103.6,
+        "dau_m": 34.1,
+        "paid_subscribers_m": 8.0,
+        "bookings_usd_m": 190.1,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000165/q2fy25duolingo6-30x25share.htm",
+        "paid_share_pct": 7.722007722,
+        "dau_share_pct": 32.9150579151
+      },
+      {
+        "quarter": "2024Q3",
+        "mau_m": 113.1,
+        "dau_m": 37.2,
+        "paid_subscribers_m": 8.6,
+        "bookings_usd_m": 211.5,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828025049514/q3fy25duolingo9-30x25share.htm",
+        "paid_share_pct": 7.6038903625,
+        "dau_share_pct": 32.8912466844
+      },
+      {
+        "quarter": "2024Q4",
+        "mau_m": 116.7,
+        "dau_m": 40.5,
+        "paid_subscribers_m": 9.5,
+        "bookings_usd_m": 271.6,
+        "source_url": "https://investors.duolingo.com/static-files/d0adccff-bfe0-4d10-a5bc-f116d746afd2",
+        "paid_share_pct": 8.1405312768,
+        "dau_share_pct": 34.7043701799
+      },
+      {
+        "quarter": "2025Q1",
+        "mau_m": 130.2,
+        "dau_m": 46.6,
+        "paid_subscribers_m": 10.3,
+        "bookings_usd_m": 271.6,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000098/q1fy25duolingo3-31x25share.htm",
+        "paid_share_pct": 7.910906298,
+        "dau_share_pct": 35.7910906298
+      },
+      {
+        "quarter": "2025Q2",
+        "mau_m": 128.3,
+        "dau_m": 47.7,
+        "paid_subscribers_m": 10.9,
+        "bookings_usd_m": 268.0,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000165/q2fy25duolingo6-30x25share.htm",
+        "paid_share_pct": 8.4957131723,
+        "dau_share_pct": 37.1784879189
+      },
+      {
+        "quarter": "2025Q3",
+        "mau_m": 135.3,
+        "dau_m": 50.5,
+        "paid_subscribers_m": 11.5,
+        "bookings_usd_m": 281.9,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828025049514/q3fy25duolingo9-30x25share.htm",
+        "paid_share_pct": 8.4996304508,
+        "dau_share_pct": 37.3244641537
+      },
+      {
+        "quarter": "2025Q4",
+        "mau_m": 133.1,
+        "dau_m": 52.7,
+        "paid_subscribers_m": 12.2,
+        "bookings_usd_m": 336.8,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012513/q4fy25duolingo12-31x25shar.htm",
+        "paid_share_pct": 9.166040571,
+        "dau_share_pct": 39.5942900075
+      }
+    ],
+    "doordash": [
+      {
+        "quarter": "2023Q4",
+        "orders_m": 574,
+        "marketplace_gov_usd_m": 17639,
+        "revenue_usd_m": 2303,
+        "source_url": "https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "gov_per_order": 30.7299651568,
+        "revenue_gov_pct": 13.0562957084
+      },
+      {
+        "quarter": "2024Q1",
+        "orders_m": 620,
+        "marketplace_gov_usd_m": 19239,
+        "revenue_usd_m": 2513,
+        "source_url": "https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "gov_per_order": 31.0306451613,
+        "revenue_gov_pct": 13.06200946
+      },
+      {
+        "quarter": "2024Q2",
+        "orders_m": 635,
+        "marketplace_gov_usd_m": 19711,
+        "revenue_usd_m": 2630,
+        "source_url": "https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "gov_per_order": 31.0409448819,
+        "revenue_gov_pct": 13.3428035107
+      },
+      {
+        "quarter": "2024Q3",
+        "orders_m": 643,
+        "marketplace_gov_usd_m": 20002,
+        "revenue_usd_m": 2706,
+        "source_url": "https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "gov_per_order": 31.1073094868,
+        "revenue_gov_pct": 13.5286471353
+      },
+      {
+        "quarter": "2024Q4",
+        "orders_m": 685,
+        "marketplace_gov_usd_m": 21279,
+        "revenue_usd_m": 2873,
+        "source_url": "https://ir.doordash.com/news/news-details/2025/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "gov_per_order": 31.0642335766,
+        "revenue_gov_pct": 13.5015743221
+      },
+      {
+        "quarter": "2025Q1",
+        "orders_m": 732,
+        "marketplace_gov_usd_m": 23076,
+        "revenue_usd_m": 3032,
+        "source_url": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2025-Financial-Results/",
+        "gov_per_order": 31.5245901639,
+        "revenue_gov_pct": 13.1391922344
+      },
+      {
+        "quarter": "2025Q2",
+        "orders_m": 761,
+        "marketplace_gov_usd_m": 24244,
+        "revenue_usd_m": 3284,
+        "source_url": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2025-Financial-Results/",
+        "gov_per_order": 31.8580814717,
+        "revenue_gov_pct": 13.5456195347
+      },
+      {
+        "quarter": "2025Q3",
+        "orders_m": 776,
+        "marketplace_gov_usd_m": 25015,
+        "revenue_usd_m": 3446,
+        "source_url": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2025-Financial-Results/",
+        "gov_per_order": 32.2358247423,
+        "revenue_gov_pct": 13.7757345593
+      },
+      {
+        "quarter": "2025Q4",
+        "orders_m": 903,
+        "marketplace_gov_usd_m": 29683,
+        "revenue_usd_m": 3955,
+        "source_url": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2025-Financial-Results/",
+        "gov_per_order": 32.8715393134,
+        "revenue_gov_pct": 13.32412492
+      }
+    ],
+    "decomposition": [
+      {
+        "company": "Spotify",
+        "period": "2024Q4\u20132025Q4",
+        "audience_log_pts": 10.6692960892,
+        "share_log_pts": -0.8966070089,
+        "paid_log_pts": 9.7726890803,
+        "start_share_pct": 38.962962963,
+        "end_share_pct": 38.6151797603
+      },
+      {
+        "company": "Duolingo",
+        "period": "2024Q4\u20132025Q4",
+        "audience_log_pts": 13.1494186109,
+        "share_log_pts": 11.8649967024,
+        "paid_log_pts": 25.0144153133,
+        "start_share_pct": 8.1405312768,
+        "end_share_pct": 9.166040571
+      }
+    ],
+    "marketplace": {
+      "orders": 27.63037151547601,
+      "gov_per_order": 5.655010531542244,
+      "revenue_per_gov": -1.3229999247717725,
+      "total": 31.96238212224648
+    }
+  },
+  "airbnb": {
+    "data": [
+      {
+        "year": 2021,
+        "vintage": 2022,
+        "bookings_m": 300.6,
+        "gbv_usd_m": null,
+        "definition": "Nights and Experiences",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972023000003/abnb-20221231.htm"
+      },
+      {
+        "year": 2022,
+        "vintage": 2022,
+        "bookings_m": 393.7,
+        "gbv_usd_m": null,
+        "definition": "Nights and Experiences",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972023000003/abnb-20221231.htm"
+      },
+      {
+        "year": 2023,
+        "vintage": 2024,
+        "bookings_m": 448.0,
+        "gbv_usd_m": 73252.0,
+        "definition": "Nights and Experiences",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/abnb-20241231.htm"
+      },
+      {
+        "year": 2024,
+        "vintage": 2024,
+        "bookings_m": 492.0,
+        "gbv_usd_m": 81784.0,
+        "definition": "Nights and Experiences",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/abnb-20241231.htm"
+      },
+      {
+        "year": 2024,
+        "vintage": 2025,
+        "bookings_m": 492.0,
+        "gbv_usd_m": 81784.0,
+        "definition": "Nights and Seats (includes services)",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm"
+      },
+      {
+        "year": 2025,
+        "vintage": 2025,
+        "bookings_m": 533.0,
+        "gbv_usd_m": 91273.0,
+        "definition": "Nights and Seats (includes services)",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm"
+      }
+    ],
+    "overlap": {
+      "old_m": 492.0,
+      "new_m": 492.0,
+      "delta_rounded_m": 0.0
+    }
+  },
+  "events": [
+    {
+      "company": "Netflix",
+      "event_date": "2024-04-18",
+      "effective_period": "2025Q1",
+      "category": "cessation",
+      "old_metric": "Paid memberships / ARM",
+      "retained_or_new": "Revenue; milestone updates possible",
+      "comparability": "Regular target unavailable",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000127/ex991_q124.htm"
+    },
+    {
+      "company": "Meta",
+      "event_date": "2024-02-01",
+      "effective_period": "2024Q1",
+      "category": "scope and cessation",
+      "old_metric": "Facebook DAU / MAU / ARPU; Family MAP",
+      "retained_or_new": "Family DAP / ARPP; regional ad growth",
+      "comparability": "Different covered populations; no direct splice",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm"
+    },
+    {
+      "company": "Roblox",
+      "event_date": "2023-02-15",
+      "effective_period": "2023-04",
+      "category": "frequency",
+      "old_metric": "Monthly operating estimates",
+      "retained_or_new": "Quarterly operating metrics",
+      "comparability": "Monthly path no longer observed; quarterly aggregates retained",
+      "source_url": "https://ir.roblox.com/news/news-details/2023/Roblox-Reports-Fourth-Quarter-and-Full-Year-2022-Financial-Results/default.aspx"
+    },
+    {
+      "company": "Airbnb",
+      "event_date": "2025-08-06",
+      "effective_period": "2025Q2",
+      "category": "definition expansion",
+      "old_metric": "Nights and Experiences Booked",
+      "retained_or_new": "Nights and Seats Booked (adds services)",
+      "comparability": "Rounded overlapping 2024 volume matches; future service mix changes",
+      "source_url": "https://s26.q4cdn.com/656283129/files/doc_financials/2025/q2/Airbnb_Q2-2025-Shareholder-Letter.pdf"
+    },
+    {
+      "company": "DoorDash",
+      "event_date": "2026-02-18",
+      "effective_period": "2025Q4",
+      "category": "acquisition / perimeter",
+      "old_metric": "Pre-Deliveroo consolidated group",
+      "retained_or_new": "Consolidated group including Deliveroo",
+      "comparability": "Q4 growth not purely organic",
+      "source_url": "https://ir.doordash.com/news/news-details/2026/DoorDash-Releases-Fourth-Quarter-and-Full-Year-2025-Financial-Results/"
+    }
+  ]
+}
